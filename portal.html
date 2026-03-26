@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal | CareerPulse</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">CareerPulse</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portal.html" class="active">Job Portal</a></li>
+                <li><a href="prep-dsa.html">DSA Sheet</a></li>
+                <li><a href="prep-aptitude.html">Prep Resources</a></li>
+                <li><a href="company-prep.html">Company Prep</a></li>
+            </ul>
+            <a href="portal.html" class="btn btn-primary">Find Jobs</a>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 120px; padding-bottom: 80px;">
+        <header style="margin-bottom: 40px;">
+            <h1 style="font-size: 2.5rem; margin-bottom: 12px;">Explore Opportunities</h1>
+            <p style="color: var(--text-secondary);">Find your next career move with top tech companies.</p>
+        </header>
+
+        <section class="filter-bar">
+            <input type="text" id="role-input" placeholder="Search by role, company, or skills...">
+            <select id="location-select">
+                <option value="all">All Locations</option>
+                <option value="remote">Remote</option>
+                <option value="bangalore">Bangalore</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="pune">Pune</option>
+            </select>
+            <button id="search-btn" class="btn btn-primary">Search</button>
+        </section>
+
+        <div class="job-list">
+            <!-- Job 1 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">G</div>
+                    <div class="job-details">
+                        <h3>Software Engineer III</h3>
+                        <p class="company-name">Google</p>
+                        <div class="job-meta">
+                            <span>📍 Bangalore, India</span>
+                            <span>💰 $150k - $200k</span>
+                            <span>🕒 2 days ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag">Full-time</span>
+                    <button class="btn btn-primary" style="padding: 8px 20px;">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">M</div>
+                    <div class="job-details">
+                        <h3>Frontend Developer</h3>
+                        <p class="company-name">Microsoft</p>
+                        <div class="job-meta">
+                            <span>📍 Hyderabad, India</span>
+                            <span>💰 Negotiable</span>
+                            <span>🕒 5 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag">Remote</span>
+                    <button class="btn btn-primary" style="padding: 8px 20px;">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">A</div>
+                    <div class="job-details">
+                        <h3>SDE - 2</h3>
+                        <p class="company-name">Amazon</p>
+                        <div class="job-meta">
+                            <span>📍 Pune, India</span>
+                            <span>💰 $120k - $160k</span>
+                            <span>🕒 1 week ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag">On-site</span>
+                    <button class="btn btn-primary" style="padding: 8px 20px;">Apply Now</button>
+                </div>
+            </div>
+            
+            <!-- Job 4 -->
+            <div class="job-card">
+                <div class="job-info">
+                    <div class="company-logo">T</div>
+                    <div class="job-details">
+                        <h3>System Engineer</h3>
+                        <p class="company-name">TCS</p>
+                        <div class="job-meta">
+                            <span>📍 Remote</span>
+                            <span>💰 Standard</span>
+                            <span>🕒 1 day ago</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; flex-direction: column; align-items: flex-end; gap: 12px;">
+                    <span class="tag">Entry Level</span>
+                    <button class="btn btn-primary" style="padding: 8px 20px;">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CareerPulse. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>

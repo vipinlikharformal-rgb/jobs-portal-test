@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Prep | CareerPulse</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <style>
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 32px;
+        }
+        .company-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            padding: 32px;
+            border-radius: var(--radius-lg);
+            transition: all 0.3s ease;
+        }
+        .company-card:hover {
+            transform: scale(1.02);
+            border-color: var(--accent);
+        }
+        .round-box {
+            background: var(--bg-deep);
+            padding: 12px;
+            border-radius: var(--radius-sm);
+            margin-top: 16px;
+            border-left: 3px solid var(--accent);
+        }
+        .round-title {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+        .round-desc {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">CareerPulse</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portal.html">Job Portal</a></li>
+                <li><a href="prep-dsa.html">DSA Sheet</a></li>
+                <li><a href="prep-aptitude.html">Prep Resources</a></li>
+                <li><a href="company-prep.html" class="active">Company Prep</a></li>
+            </ul>
+            <a href="portal.html" class="btn btn-primary">Find Jobs</a>
+        </div>
+    </nav>
+
+    <main class="container" style="padding-top: 120px; padding-bottom: 80px;">
+        <header style="margin-bottom: 60px;">
+            <h1 style="font-size: 2.5rem; margin-bottom: 12px;">Company Specific Guides</h1>
+            <p style="color: var(--text-secondary);">Deep dive into the hiring processes of the world's leading tech firms.</p>
+        </header>
+
+        <div class="company-grid">
+            <!-- Google -->
+            <div class="company-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+                    <div class="company-logo" style="background: #ffffff10;">G</div>
+                    <h2 style="font-size: 1.5rem;">Google</h2>
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-secondary);">Focus: Data Structures, Algorithms, and "Googliness".</p>
+                
+                <div class="round-box">
+                    <div class="round-title">Round 1: Online Assessment</div>
+                    <div class="round-desc">2 Coding questions (Medium-Hard) in 90 mins.</div>
+                </div>
+                <div class="round-box" style="border-left-color: var(--secondary);">
+                    <div class="round-title">Round 2-4: Technical Interviews</div>
+                    <div class="round-desc">Focus on DSA, System Design, and Problem Solving.</div>
+                </div>
+                <div class="round-box" style="border-left-color: #10b981;">
+                    <div class="round-title">Round 5: Googlyness & Leadership</div>
+                    <div class="round-desc">Behavioral and situational questions.</div>
+                </div>
+                
+                <a href="#" style="display: block; margin-top: 24px; color: var(--accent); font-weight: 600;">Full Syllabus & Pattern &rarr;</a>
+            </div>
+
+            <!-- Microsoft -->
+            <div class="company-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+                    <div class="company-logo" style="background: #ffffff10;">M</div>
+                    <h2 style="font-size: 1.5rem;">Microsoft</h2>
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-secondary);">Focus: Problem solving, CS Fundamentals, and OS/Networking.</p>
+                
+                <div class="round-box">
+                    <div class="round-title">Round 1: Coding Test</div>
+                    <div class="round-desc">3 Questions on Codility platform.</div>
+                </div>
+                <div class="round-box" style="border-left-color: var(--secondary);">
+                    <div class="round-title">Technical Interviews</div>
+                    <div class="round-desc">Mix of DSA and architectural discussions.</div>
+                </div>
+                <div class="round-box" style="border-left-color: #10b981;">
+                    <div class="round-title">AA Round (As-Appropriate)</div>
+                    <div class="round-desc">Final cultural fit and high-level bar raiser.</div>
+                </div>
+                
+                <a href="#" style="display: block; margin-top: 24px; color: var(--accent); font-weight: 600;">Full Syllabus & Pattern &rarr;</a>
+            </div>
+
+            <!-- Amazon -->
+            <div class="company-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+                    <div class="company-logo" style="background: #ffffff10;">A</div>
+                    <h2 style="font-size: 1.5rem;">Amazon</h2>
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-secondary);">Focus: Leadership Principles (LP) and Scalability.</p>
+                
+                <div class="round-box">
+                    <div class="round-title">Round 1: OA1 & OA2</div>
+                    <div class="round-desc">Debugging, Coding, and Work Style Simulation.</div>
+                </div>
+                <div class="round-box" style="border-left-color: var(--secondary);">
+                    <div class="round-title">The Loop Interviews</div>
+                    <div class="round-desc">4-5 rounds focusing on LP and Tech skills.</div>
+                </div>
+                
+                <a href="#" style="display: block; margin-top: 24px; color: var(--accent); font-weight: 600;">Full Syllabus & Pattern &rarr;</a>
+            </div>
+
+            <!-- TCS -->
+            <div class="company-card">
+                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+                    <div class="company-logo" style="background: #ffffff10;">T</div>
+                    <h2 style="font-size: 1.5rem;">TCS (NQT)</h2>
+                </div>
+                <p style="font-size: 0.95rem; color: var(--text-secondary);">Focus: Aptitude, English, and basic Programming.</p>
+                
+                <div class="round-box">
+                    <div class="round-title">Round 1: NQT (Foundation + Advanced)</div>
+                    <div class="round-desc">Aptitude, Reasoning, Verbal, and 2 Coding.</div>
+                </div>
+                <div class="round-box" style="border-left-color: #10b981;">
+                    <div class="round-title">TR + MR + HR Round</div>
+                    <div class="round-desc">Technical, Managerial, and HR interview combined.</div>
+                </div>
+                
+                <a href="#" style="display: block; margin-top: 24px; color: var(--accent); font-weight: 600;">Full Syllabus & Pattern &rarr;</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CareerPulse. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>
